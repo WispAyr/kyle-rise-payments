@@ -17,8 +17,8 @@ import json
 from fastapi.responses import HTMLResponse, RedirectResponse, JSONResponse
 
 # ── Config ─────────────────────────────────────────────────────────
-STRIPE_SECRET_KEY = os.getenv("STRIPE_SECRET_KEY", "sk_test_REDACTED")
-STRIPE_PUBLISHABLE_KEY = os.getenv("STRIPE_PUBLISHABLE_KEY", "pk_test_REDACTED")
+STRIPE_SECRET_KEY = os.environ["STRIPE_SECRET_KEY"]
+STRIPE_PUBLISHABLE_KEY = os.environ["STRIPE_PUBLISHABLE_KEY"]
 STRIPE_WEBHOOK_SECRET = os.getenv("STRIPE_WEBHOOK_SECRET", "")
 BASE_URL = os.getenv("BASE_URL", "https://payments.kylerise.info")
 DB_PATH = os.getenv("DB_PATH", "/root/kyle-rise-payments/payments.db")
